@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.maximojavierarce.com/"><img src="./assets/banner.svg" alt="Máximo Javier Arce · Web3 & Smart Contract Developer" width="100%"></a>
+<a href="https://www.maximojavierarce.com/"><img src="/assets/banner.svg" alt="Máximo Javier Arce · Web3 & Smart Contract Developer" width="100%"></a>
 
 [![Website](https://img.shields.io/badge/website-maximojavierarce.com-19e6ff?style=for-the-badge&labelColor=0a0718)](https://www.maximojavierarce.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-ff4fd8?style=for-the-badge&labelColor=0a0718)](https://www.linkedin.com/in/maximo-javier-arce-57b5662b3)
